@@ -8,4 +8,4 @@ Bei Scans werden PosLists erstellt, die jeweils genau einen Chunk referenzieren,
 
 Macht es auf einem ReferenceSegment Sinn, sortiert zu suchen?
 
-Welche Operatoren könnten überhaupt sinnvoll die Flags setzen und erhalten? Wo können wir es nicht wissen (SIMD)? - Timeout 30min z.B. HashJoin
+Welche Operatoren könnten überhaupt sinnvoll die Flags setzen und erhalten? Wo können wir es nicht wissen (SIMD)? *  Timeout 30min z.B. HashJoin
